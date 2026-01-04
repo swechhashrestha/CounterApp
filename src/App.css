@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background:linear-gradient(to right, rgb(117, 205, 192), rgb(175, 222, 215), rgb(174, 243, 174));
+}
+
+.parent{
+  height: 100vh;
+  width: full;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.parent h1{
+  color: rgb(48, 47, 47);
+  font-size: 50px;
+  margin-bottom: 2px;
+}
+
+.subtitle{
+  color: rgb(66, 65, 65);
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.box{
+  background: linear-gradient(135deg, rgb(151, 191, 193), rgb(161, 224, 231), rgb(197, 235, 197));
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  padding: 40px;
+  height: 300px;
+  width: fit-content;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.count{
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.reset{
+  border: none;
+  background-color:rgb(155, 219, 224);
+  font-size: 30px;
+  font-style: italic;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.buttons button{
+  align-content: center;
+  font-size: 15px;
+  margin-top: 20px;
+  margin: 7px;
+  margin-bottom: 10px;
+  width: 110px;
+  padding: 10px 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(83, 202, 220);
+}
+
+.buttons button:hover{
+  background-color: rgb(82, 185, 199);
+  color: white;
+}
+
+.btn button {
+  margin: 8px;
+  width: 45px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+input {
+  padding: 8px;
+  width: 120px;
+  margin-top: 10px;
+  border-radius: 3px;
+  border: none;
+  outline: none;
+  text-align: center;
+}
